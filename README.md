@@ -176,3 +176,11 @@ height extender and the updated USB holder and cover.
 - [Mechanical and assembly drawings, Rev F](docs/JoyFon-mechanical-drawings.pdf)
 - [Main Controller PCB schematic](hw/controller/PhoneController.pdf)
 - [USB Daughterboard schematic](hw/usb/PhoneControllerUSB.pdf)
+
+## Sponsored by
+
+<p align="center">
+  <a href="https://www.pcbway.com">
+    <img src="images/PCBWay-logo.webp" alt="PCBWay" width="300">
+  </a>
+</p>

@@ -745,7 +745,7 @@ code, pre { font-family: var(--mono); }
   letter-spacing: 0.08em;
 }
 .footer__sponsor-logo {
-  max-width: 200px;
+  max-width: min(200px, 40vw);
   height: auto;
 }
 

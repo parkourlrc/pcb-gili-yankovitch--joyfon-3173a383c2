@@ -11,6 +11,18 @@ Game Boy Color: a 4-way D-pad plus `A`, `B`, `X`, `Y`, shoulder buttons
   <img src="images/JoyFon-Dark-Hero.gif" alt="Joyfon controller">
 </p>
 
+## Sponsored by
+
+> [!TIP]
+> Huge thanks to [PCBWay](https://www.pcbway.com/) for sponsoring this project.
+> They make great quality PCB and I'm running with them through every project of mine.
+> Their quality control and end-to-end product manufacturing is superb. I strongly recommend using their services.
+> Check them out at [pcbway.com](https://www.pcbway.com/).
+
+<p align="center">
+  <a href="https://www.pcbway.com">
+    <img src="images/PCBWay-logo.webp" alt="PCBWay" width="300">
+
 ## Enclosure & PCB
 
 The 3D-printable enclosure is modeled in Onshape:
@@ -176,11 +188,3 @@ height extender and the updated USB holder and cover.
 - [Mechanical and assembly drawings, Rev F](docs/JoyFon-mechanical-drawings.pdf)
 - [Main Controller PCB schematic](hw/controller/PhoneController.pdf)
 - [USB Daughterboard schematic](hw/usb/PhoneControllerUSB.pdf)
-
-## Sponsored by
-
-<p align="center">
-  <a href="https://www.pcbway.com">
-    <img src="images/PCBWay-logo.webp" alt="PCBWay" width="300">
-  </a>
-</p>
